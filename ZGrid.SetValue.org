@@ -1,6 +1,23 @@
-| SetValue(int x, int y, T value) | Set the value to a certain cell in a ZGrid on coordinate x and y.|
+public void SetValue(int x, int y, T value)
 
-| SetValue(Vector3 worldPosition, T value) | Set the value to a certain cell in a ZGrid on coordinate x and y from a world position within the grid.| 
+* Description
+
+Set the value to a certain cell in a ZGrid on coordinate *x* and *y*.
+
+* Parameters
+
+| *x* | X Coordinate on grid|
+| *y* | Y Coordinate on grid|
+| *value* | Value to be assigned on position *x* and *y* |
+
+public void SetValue(Vector3 worldPosition, T value)
+
+* Description
+Set the value to a certain cell in a ZGrid on coordinate x and y from a world position within the grid.
+
+* Parameters
+| *worldPosition* | World position as UnityEngine.Vector3|
+| *value* | Value to be assigned to cell on *worldposition* |
 
 Set the value of a gridcell of type <T>.
 
