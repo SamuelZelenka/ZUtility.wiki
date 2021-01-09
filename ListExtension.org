@@ -2,3 +2,5 @@ ListExtension<T>
 
 * Description
 ListExtension is a static class with additional methods to manipulate the List<T> within the System.Collections.Generic namespace.
+
+[[https://github.com/SamuelZelenka/ZUtility/wiki/ZGrid.GetWorldPosition][GetWorldPosition]]
