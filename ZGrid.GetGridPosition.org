@@ -1,0 +1,10 @@
+ public void GetGridPosition(Vector3 *worldPosition*, out int *x*, out int *y*)
+
+* Description
+Get grid coordinates from world position.
+
+* Parameters
+| *worldPosition* | |
+|out *x* | out the X pos from world position |
+|out *y* | out the Y pos from world position |
+
