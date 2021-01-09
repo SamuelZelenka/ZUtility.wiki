@@ -1,1 +1,0 @@
-Set the value to a certain cell in a ZGrid on coordinate x and y. T has to match the grid type. 
