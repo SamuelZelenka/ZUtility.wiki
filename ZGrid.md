@@ -18,4 +18,9 @@ public class ExampleGrid : MonoBehaviour
     }
 }
 ```
+[DrawDebugGrid](https://github.com/SamuelZelenka/ZUtility/wiki/ZGrid.DrawDebugGrid())
+
+[GetValue](https://github.com/SamuelZelenka/ZUtility/wiki/ZGrid.GetValue)
+
+[SetValue](https://github.com/SamuelZelenka/ZUtility/wiki/ZGrid.SetValue)
 
