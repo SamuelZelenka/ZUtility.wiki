@@ -1,4 +1,7 @@
-|DrawDebugGrid()|Draw debug grid and ToString() in the editor window|
+public void DrawDebugGrid()
+
+
+* Description
 
 Draws a debug outline for the grid in the editor window as well as creating a TextMesh object on top of each grid cell.
 
