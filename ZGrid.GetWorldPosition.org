@@ -6,4 +6,4 @@ Get the world position of a specific cell in the grid through coordinates *x* an
 * Parameters
 
 | *x* | X coordinate in grid |
-| *y* | X coordinate in grid |
+| *y* | Y coordinate in grid |
