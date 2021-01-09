@@ -1,7 +1,20 @@
-| GetValue(int x, int y) | Get the value of a certain cell in a ZGrid on coordinate x and y.|
+public T GetValue(int *x*, int *y*)
 
-| GetValue(Vector3 worldPosition) | Get the value of a certain cell in a ZGrid on coordinate x and y from a world position within the grid.| 
+* Description
+ Get the value of a certain cell in a ZGrid on coordinate x and y.
 
-Get the value of a gridcell of type <T>.
+* Properties
+|x | X coordinate in grid|
+|y | Y coordinate in grid|
+
+--------------------------
+
+public T GetValue(Vector3 *worldPosition*)
+
+* Description
+ Get the value of a certain cell in a ZGrid on coordinate x and y from a world position within the grid.
+
+* Properties
+|worldPosition| a point in 3D space as a UnityEngine.Vector3|
 
 
