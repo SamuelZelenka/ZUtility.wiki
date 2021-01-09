@@ -1,7 +1,7 @@
 public T GetValue(int *x*, int *y*)
 
 * Description
- Get the value of a certain cell in a ZGrid on coordinate x and y.
+ Get the value of a certain cell in a ZGrid on coordinate *x*and *y*.
 
 * Properties
 |x | X coordinate in grid|
