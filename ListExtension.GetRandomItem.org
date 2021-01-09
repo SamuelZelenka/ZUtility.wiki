@@ -6,6 +6,6 @@ GetRandomItem returns a random item from *list*
 
 * Parameters
 
-| *list*| List of items that can be returned |
+| *list* | List of items that can be returned |
 
 
