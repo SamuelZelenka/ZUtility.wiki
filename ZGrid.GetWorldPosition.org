@@ -1,7 +1,7 @@
 public Vector3 GetWorldPosition(int *x*, int *y*)
 
 * Description
-Get the world position of a specific cell in the grid on position *x* and *y*.
+Get the world position of a specific cell in the grid on position *x* and *y* as a UnityEngine.Vector3.
 
 * Parameters
 
