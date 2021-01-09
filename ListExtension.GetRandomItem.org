@@ -1,0 +1,11 @@
+public static T GetRandomItem<T>(List<T> *list*)
+
+* Description
+
+GetRandomItem returns a random item from *list*
+
+* Parameters
+
+| list | List of items that can be returned |
+
+
