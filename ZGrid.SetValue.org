@@ -1,4 +1,4 @@
-public void SetValue(int x, int y, T value)
+public void SetValue(int *x*, int *y*, T *value*)
 
 * Description
 
@@ -10,7 +10,7 @@ Set the value to a certain cell in a ZGrid on coordinate *x* and *y*.
 | *y* | Y Coordinate on grid|
 | *value* | Value to be assigned on position *x* and *y* |
 
-public void SetValue(Vector3 worldPosition, T value)
+public void SetValue(Vector3 *worldPosition*, T *value*)
 
 * Description
 Set the value to a certain cell in a ZGrid on coordinate x and y from a world position within the grid.
