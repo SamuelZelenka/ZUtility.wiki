@@ -1,6 +1,6 @@
 ZGrid<T>
 
-ZGrid is a collection of methods to create and use a grid in unity that can hold <T> types
+ZGrid is part of the ZUtility.Unity namespace and is a representation of a grid that has cells that can hold any object of type <T>
 
 * Constructors
 
