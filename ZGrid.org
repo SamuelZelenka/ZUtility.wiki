@@ -1,0 +1,48 @@
+ZGrid<T>
+
+ZGrid is a collection of methods to create and use a grid in unity that can hold <T> types
+
+* Constructors
+
+public ZGrid(int *width*, int *height*, float *cellSize*, Vector3 *originPosition*)
+
+public ZGrid(int *width*, int *height*, float *cellSize*, Vector3 *originPosition*, int *debugFontSize*)
+
+* Parameters
+| *width* | Number of cells in *width* |
+| *height* | Number of cells in *height* |
+| *cellSize* | Size of each cell in Unity units|
+| *originPosition* | World position from where the grid is created|
+
+*debugFontSize* is by default 10pts
+| *debugFontSize* | Font size of each cells text mesh|
+
+* Example:
+```
+using UnityEngine;
+using ZUtility.Unity;
+
+public class ExampleGrid : MonoBehaviour
+{
+    int width = 10, height = 10;
+    float cellSize = 12f;
+    Vector3 gridOrigin = Vector3.zero;
+    ZGrid<int> newGrid;
+
+    void Start()
+    {
+        newGrid = new ZGrid<int>(width, height, cellSize, gridOrigin);
+    }
+}
+```
+
+[[https://github.com/SamuelZelenka/ZUtility/wiki/ZGrid.DrawDebugGrid][DrawDebugGrid]]
+
+[[https://github.com/SamuelZelenka/ZUtility/wiki/ZGrid.GetValue][GetValue]]
+
+[[https://github.com/SamuelZelenka/ZUtility/wiki/ZGrid.SetValue][SetValue]]
+
+[[https://github.com/SamuelZelenka/ZUtility/wiki/ZGrid.DrawDebugGrid][TEMPLATE]]
+
+
+
