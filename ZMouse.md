@@ -1,0 +1,1 @@
+ZMouse is a static class adding functionality to mouse inputs in Unity.
