@@ -1,4 +1,4 @@
-public static ZMouse 
+public static class ZMouse 
 
 * Description
 
