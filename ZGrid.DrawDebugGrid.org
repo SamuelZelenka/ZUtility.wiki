@@ -3,15 +3,4 @@ public void DrawDebugGrid()
 
 * Description
 
-Draws a debug outline for the grid in the editor window as well as creating a TextMesh object on top of each grid cell.
-
-Each TextMesh object is placed on the world position of each cell.
-
-The TextMesh object display ToString() of the type within that cell.
-
----------------------------------------------------------------------------------------------------------------------------------
-
-public void DrawDebugGrid(Transform *parent*)
-
-* Description
-Define the *parent* object of the text mesh objects
+Draws a debug outline for the grid in the editor window.
