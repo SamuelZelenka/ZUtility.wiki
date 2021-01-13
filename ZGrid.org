@@ -42,11 +42,13 @@ public class ExampleGrid : MonoBehaviour
 
 [[https://github.com/SamuelZelenka/ZUtility/wiki/ZGrid.SetValue][SetValue]]
 
+[[https://github.com/SamuelZelenka/ZUtility/wiki/ZGrid.GetCell][GetCell]]
+
 [[https://github.com/SamuelZelenka/ZUtility/wiki/ZGrid.GetGridPosition][GetGridPosition]]
 
-[[https://github.com/SamuelZelenka/ZUtility/wiki/ZGrid.GetGridValueFromWorldPos][GetGridValueFromWorldPos]]
-
 [[https://github.com/SamuelZelenka/ZUtility/wiki/ZGrid.GetWorldPosition][GetWorldPosition]]
+
+[[https://github.com/SamuelZelenka/ZUtility/wiki/ZGrid.FindPath][FindPath]]
 
 
 
