@@ -10,4 +10,4 @@ public ZGridPathInfo(Vector2Int *startPos*, Vector2Int *endPos*, Vector2Int[] *p
 
 |startPos|Start position of path|
 |endPos| End position of path|
-|path|Array with all positions between *startPos* and *endPos*|
+|path|Array with all positions between *startPos* and *endPos* |
