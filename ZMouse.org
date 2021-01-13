@@ -4,7 +4,7 @@ public static class ZMouse
 
 ZMouse is a static class including methods that are useful for handling and mouse inputs beyond the UnityEnginge.Input class
 
-[[https://github.com/SamuelZelenka/ZUtility/wiki/ZGrid.DrawDebugGrid][Placeholder]]
+[[https://github.com/SamuelZelenka/ZUtility/wiki/GetMouseWorldPos][GetMouseWorldPos]]
 
 [[https://github.com/SamuelZelenka/ZUtility/wiki/ZGrid.GetValue][Placeholder]]
 
