@@ -6,4 +6,4 @@ Find a path between two points in the ZGrid. Using A* algorithm to find the shor
 |startPos | Start Cell in the grid for pathfinding.|
 |endPos | End Cell in the grid for pathfinding.|
 *Returns
-|ZGridPathInfo with path, length, start, and end position data|
+|[[https://github.com/SamuelZelenka/ZUtility/wiki/ZGrid.ZGridPathInfo][ZGridPathInfo]] with path, length, start, and end position data|
