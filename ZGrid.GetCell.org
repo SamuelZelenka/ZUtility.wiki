@@ -1,5 +1,9 @@
 public T GetCell(int *x*, int *y*)
 
+public T GetCell(Vector2Int *pos*)
+
+public T GetCell(Vector3 *worldPosition*)
+
 * Description
  Get the cell on coordinate *x* and *y* in a ZGrid.
 
@@ -7,24 +11,8 @@ public T GetCell(int *x*, int *y*)
 |x | X coordinate in grid|
 |y | Y coordinate in grid|
 
---------------------------
-public T GetCell(Vector2Int *pos*)
+|pos | X and Y coordinates using Vector2Int|
 
-* Description
- Get the cell using Vector2Int.
-
-* Properties
-|x | X coordinate in grid|
-|y | Y coordinate in grid|
-
---------------------------
-
-public T GetCell(Vector3 *worldPosition*)
-
-* Description
- Get cell using a *worldPosition*
-
-* Properties
 |worldPosition| a point in 3D space as a UnityEngine.Vector3|
 
 
