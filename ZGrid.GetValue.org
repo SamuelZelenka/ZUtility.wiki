@@ -1,20 +1,17 @@
 public T GetValue(int *x*, int *y*)
 
+public T GetValue(Vector2Int *pos*)
+
+public T GetValue(Vector3 *worldPosition*)
+
+
 * Description
  Get the value of a certain cell in a ZGrid on coordinate *x* and *y*.
 
 * Properties
 |x | X coordinate in grid|
 |y | Y coordinate in grid|
-
---------------------------
-
-public T GetValue(Vector3 *worldPosition*)
-
-* Description
- Get the value of a certain cell in a ZGrid on coordinate x and y from a world position within the grid.
-
-* Properties
+|pos|s|
 |worldPosition| a point in 3D space as a UnityEngine.Vector3|
 
 
