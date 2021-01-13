@@ -1,7 +1,0 @@
-public T GetGridValueFromWorldPos(Vector3 *worldPosition*)
-
-* Description
-Get the cell value of position x, y in the grid from a world position.
-
-* Parameters
-| *worldPosition* | a point in 3D space as a UnityEngine.Vector3 |
