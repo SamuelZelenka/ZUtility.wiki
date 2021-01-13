@@ -5,7 +5,7 @@ public static TextMesh CreateWorldText(Transform parent, string text, Vector3 lo
 Creates a textmesh object in the game scene
 
 * Parameters
-|parent|*parent* for the new textMesh object|
+|parent| *parent* for the new textMesh object|
 |text| string with the *text* that should be displayed on the new textMesh|
 |localPosition| *localPosition* of the new textMesh object|
 |fontSize| *fontSize* of the text in the new textMesh|
