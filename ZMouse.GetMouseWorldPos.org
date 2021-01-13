@@ -3,4 +3,5 @@
 * Description
 Uses UnityEngine.Input.mousePosition to return the world position from the mouse pixel position along the near clipping plane of the main camera.
 
-
+* Returns
+|return the world position of a mouse click|
