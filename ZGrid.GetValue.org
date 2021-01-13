@@ -11,7 +11,7 @@ public T GetValue(Vector3 *worldPosition*)
 * Properties
 |x | X coordinate in grid|
 |y | Y coordinate in grid|
-|pos|s|
+|pos|X and Y coordinates using Vector2Int|
 |worldPosition| a point in 3D space as a UnityEngine.Vector3|
 
 
