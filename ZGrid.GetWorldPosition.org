@@ -7,3 +7,6 @@ Get the world position of a specific cell in the grid on position *x* and *y* as
 
 | *x* | X position in grid |
 | *y* | Y position in grid |
+
+* Returns
+| Cell world position as vector3 from grid position *x* and *y*|
