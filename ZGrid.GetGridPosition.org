@@ -8,3 +8,6 @@ Get grid coordinates from world position.
 |out *x* | out the X pos from world position |
 |out *y* | out the Y pos from world position |
 
+* Returns
+
+| UnityEngine.Vector2Int with the coordinates for the cell on *worldPosition* |
