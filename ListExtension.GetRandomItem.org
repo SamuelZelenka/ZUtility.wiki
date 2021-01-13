@@ -8,4 +8,7 @@ GetRandomItem returns a random item from *list*
 
 | *list* | List of items that can be returned |
 
+* Returns
+|Return a random object of type <T> from the list|
+
 
