@@ -1,9 +1,10 @@
-public ZGridPathInfo FindPath(Vector2Int *startPos*, Vector2Int *endPos*)
+public ZGridPathInfo FindPath(Vector2Int *startPos*, Vector2Int *endPos*, bool *diagonals* )
 
 * Description
 Find a path between two points in the ZGrid. Using A* algorithm to find the shortest path.
 * Properties
 |startPos | Start Cell in the grid for pathfinding.|
 |endPos | End Cell in the grid for pathfinding.|
+|diagonals| include *diagonals* in pathfinding|
 *Returns
 |[[https://github.com/SamuelZelenka/ZUtility/wiki/ZGrid.ZGridPathInfo][ZGridPathInfo]] with path, length, start, and end position data|
