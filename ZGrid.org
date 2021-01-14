@@ -6,16 +6,11 @@ ZGrid is part of the ZUtility.Unity namespace and is a representation of a grid 
 
 public ZGrid(int *width*, int *height*, float *cellSize*, Vector3 *originPosition*)
 
-public ZGrid(int *width*, int *height*, float *cellSize*, Vector3 *originPosition*, int *debugFontSize*)
-
 * Parameters
 | *width* | Number of cells in *width* |
 | *height* | Number of cells in *height* |
 | *cellSize* | Size of each cell in Unity units|
 | *originPosition* | World position from where the grid is created|
-
-*debugFontSize* is by default 10pts
-| *debugFontSize* | Font size of each cells text mesh|
 
 * Example:
 ```
