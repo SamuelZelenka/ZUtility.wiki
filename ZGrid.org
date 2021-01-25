@@ -5,6 +5,7 @@ ZGrid is part of the ZUtility.Unity namespace and is a representation of a grid 
 * Constructors
 
 public ZGrid(int *width*, int *height*, float *cellSize*, Vector3 *originPosition*)
+
 public ZGrid(int *width*, int *height*, float *cellSizeX*, float *cellSizeY*, Vector3 *originPosition*)
 
 * Parameters
